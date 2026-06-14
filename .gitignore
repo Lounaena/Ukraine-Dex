@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+dashboard/node_modules/
+.pnp/
+.pnp.js
+
+# Production build output
+dashboard/dist/
+
+# Python compiled files and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Databases and dynamic SQLite files
+settings.db
+settings.db-journal
+settings.db-shm
+settings.db-wal
+
+# Secrets and local configurations
+bot/.env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+# Large archives and temporary folders
+UkraineDex.rar
+temp/
+bot/temp/
