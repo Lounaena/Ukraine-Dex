@@ -31,12 +31,12 @@ UkraineDex operates as a two-service system coordinated by PM2:
 
 ```mermaid
 graph TD
-    A[Discord Client] <-->|Slash Commands & Interactions| B["Discord Bot (Python / discord.py)"]
-    B <-->|Reads/Writes| C["Database (SQLite / settings.db)"]
-    B <-->|Internal API (Port 3001)| D["Dashboard Backend (Node.js / Express)"]
-    D <-->|Reads| C
-    D <-->|Serves static files| E["Dashboard Frontend (React / Vite)"]
-    F[Administrator] <-->|HTTP Requests / Web UI| E
+    A[Discord Client] -->|"Slash Commands & Interactions"| B["Discord Bot (Python / discord.py)"]
+    B -->|"Reads & Writes"| C["Database (SQLite / settings.db)"]
+    B -->|"Internal API (Port 3001)"| D["Dashboard Backend (Node.js / Express)"]
+    D -->|"Reads"| C
+    D -->|"Serves static files"| E["Dashboard Frontend (React / Vite)"]
+    F[Administrator] -->|"HTTP Requests & Web UI"| E
 ```
 
 1. **Discord Bot (Python)**: High-performance, asynchronous bot using `discord.py` for bot interactions, and an embedded `aiohttp` web server (on port `3001`) to handle administrative API commands from the web dashboard.
